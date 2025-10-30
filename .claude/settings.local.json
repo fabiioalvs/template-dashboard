@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(dir \"C:\\Projetos\\DASHBOARD-TEMPLATE\\src\" /B)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
