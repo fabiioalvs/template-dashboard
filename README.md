@@ -61,12 +61,6 @@ src/
 
 ## Personalização
 
-### Alterando os dados dos gráficos
-
-- **Receita Mensal**: Edite o array `data` em `src/components/RevenueChart.tsx`
-- **Produtos Mais Vendidos**: Edite o array `data` em `src/components/ProductsChart.tsx`
-- **KPIs**: Edite as props dos componentes `KPICard` em `src/App.tsx`
-
 ### Alterando o menu lateral
 
 Edite o array `menuItems` em `src/components/Sidebar.tsx` para adicionar/remover itens de menu.
